@@ -192,7 +192,7 @@ Here is the folder structuring for the project:
 
 1.  Clone the repository:
 
-         git clone https://github.com/abubakarmunir712/dsa-final-project
+         git clone https://github.com/aabr2612/Indian-Rummy
 
 2.  Install the necessary dependencies:
 
